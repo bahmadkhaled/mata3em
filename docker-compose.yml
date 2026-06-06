@@ -1,0 +1,38 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: moviyum-mysql
+    restart: unless-stopped
+    ports:
+      - "${FORWARD_DB_PORT:-3306}:3306"
+    environment:
+      MYSQL_DATABASE: moviyum
+      MYSQL_USER: moviyum
+      MYSQL_PASSWORD: secret
+      MYSQL_ROOT_PASSWORD: secret
+    volumes:
+      - moviyum-mysql-data:/var/lib/mysql
+      - ./docker/mysql:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-umoviyum", "-psecret"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+
+  queue:
+    image: php:8.2-cli
+    working_dir: /var/www
+    volumes:
+      - .:/var/www
+    command: php artisan queue:work --queue=tenants,default --sleep=3 --tries=3
+    depends_on:
+      - mysql
+      - redis
+    env_file: .env
+
+volumes:
+  moviyum-mysql-data:

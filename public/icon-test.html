@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Icon Test</title>
+  <link rel="stylesheet" href="/vendor/tabler-icons/tabler-icons.min.css">
+  <style>
+    body { font-size: 24px; padding: 20px; }
+    .row { margin: 10px 0; }
+    /* Test override: force show */
+    .force-icon::before { display: inline-block !important; content: "\eb5b" !important; font-family: "tabler-icons" !important; }
+  </style>
+</head>
+<body>
+  <h2>Icon font test</h2>
+  <div class="row">Normal tabler: <i class="ti ti-qrcode"></i></div>
+  <div class="row">Manual class: <i class="force-icon"></i></div>
+  <div class="row">Unicode char: <span style="font-family:'tabler-icons'">&#xeb5b;</span></div>
+  <hr>
+  <p>If you see icons above, font is loading. If you see boxes, font is NOT loading.</p>
+  <p>Check browser DevTools → Network tab for any failed font requests.</p>
+</body>
+</html>

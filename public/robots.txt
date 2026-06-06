@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Allow: /blog
+Allow: /features
+Allow: /pricing
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /onboarding
+Disallow: /api
+Sitemap: https://moviyum.com/sitemap.xml

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f97316">
+  <title>Offline — MoviYum</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; background: #f9fafb; color: #111; text-align: center; }
+    .logo { font-size: 28px; font-weight: bold; color: #f97316; margin-bottom: 24px; }
+    h1 { font-size: 20px; margin: 0 0 12px; }
+    p { color: #6b7280; font-size: 15px; line-height: 1.5; }
+    button { margin-top: 24px; background: #f97316; color: #fff; border: none; padding: 12px 24px; border-radius: 8px; font-size: 16px; cursor: pointer; }
+    .cart { margin-top: 24px; text-align: left; max-width: 320px; margin-left: auto; margin-right: auto; }
+    .cart h2 { font-size: 14px; color: #374151; }
+    .cart li { font-size: 14px; padding: 4px 0; }
+  </style>
+</head>
+<body>
+  <p class="logo">MoviYum</p>
+  <h1>You're offline</h1>
+  <p id="message">Your menu was last loaded recently.</p>
+  <button type="button" onclick="location.reload()">Try again</button>
+  <div id="cartBox" class="cart" style="display:none">
+    <h2>Last order draft</h2>
+    <ul id="cartList"></ul>
+  </div>
+  <script>
+    const last = localStorage.getItem('moviyum_last_visit');
+    const branch = localStorage.getItem('moviyum_branch');
+    if (last) {
+      const d = new Date(last);
+      document.getElementById('message').textContent =
+        (branch ? branch + ' — ' : '') + 'Last loaded on ' + d.toLocaleString() + '.';
+    }
+    try {
+      const cart = JSON.parse(localStorage.getItem('moviyum_cart') || '[]');
+      if (cart.length) {
+        document.getElementById('cartBox').style.display = 'block';
+        document.getElementById('cartList').innerHTML = cart.map(i =>
+          '<li>' + i.qty + '× ' + i.name + '</li>'
+        ).join('');
+      }
+    } catch (e) {}
+  </script>
+</body>
+</html>
