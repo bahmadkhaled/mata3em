@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Mail;
 
@@ -23,7 +23,7 @@ class TrialEndingMail extends Mailable implements ShouldQueue
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Your MoviYum trial ends in 3 days',
+            subject: 'Your Mata3em trial ends in 3 days',
         );
     }
 

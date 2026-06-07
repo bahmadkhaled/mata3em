@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -18,7 +18,7 @@ class OwnerApp extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final router = ref.watch(ownerRouterProvider);
     return MaterialApp.router(
-      title: 'MoviYum Business',
+      title: 'Mata3em Business',
       theme: ownerTheme,
       routerConfig: router,
       debugShowCheckedModeBanner: false,

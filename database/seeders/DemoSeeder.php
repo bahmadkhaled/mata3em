@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace Database\Seeders;
 
@@ -39,7 +39,7 @@ class DemoSeeder extends Seeder
             ]);
 
             $tenant->domains()->create(['domain' => 'demo.localhost']);
-            $tenant->put('email', 'demo@moviyum.com');
+            $tenant->put('email', 'demo@Mata3em.com');
             $tenant->put('onboarding_completed', true);
             $tenant->save();
         } else {
@@ -72,7 +72,7 @@ class DemoSeeder extends Seeder
 
         $owner = User::query()->create([
             'name' => 'Demo Owner',
-            'email' => 'demo@moviyum.com',
+            'email' => 'demo@Mata3em.com',
             'password' => Hash::make('demo1234'),
             'email_verified_at' => now(),
         ]);

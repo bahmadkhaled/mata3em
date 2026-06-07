@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
@@ -647,7 +647,7 @@
   <div class="max-w-5xl mx-auto px-6">
     <div class="text-center mb-16">
       <h2 class="text-4xl font-extrabold text-slate-900 mb-4">Simple, transparent pricing.</h2>
-      <p class="text-xl text-slate-500">{{ config('moviyum.trial_days', 14) }}-day free trial. Upgrade when you're ready.</p>
+      <p class="text-xl text-slate-500">{{ config('Mata3em.trial_days', 14) }}-day free trial. Upgrade when you're ready.</p>
     </div>
 
     <div x-data="{ yearly: false }">
@@ -762,7 +762,7 @@
          class="inline-block bg-[#e8470a] hover:bg-[#c93d08] text-white px-10 py-4 rounded-full text-lg font-bold transition-all shadow-xl shadow-orange-500/25 hover:-translate-y-0.5">
         Create your free menu
       </a>
-      <p class="mt-5 text-slate-400 text-sm">{{ config('moviyum.trial_days', 14) }}-day free trial · No credit card required</p>
+      <p class="mt-5 text-slate-400 text-sm">{{ config('Mata3em.trial_days', 14) }}-day free trial · No credit card required</p>
     </div>
   </div>
 </section>

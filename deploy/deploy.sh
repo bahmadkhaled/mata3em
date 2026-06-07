@@ -1,19 +1,19 @@
-#!/bin/bash
+﻿#!/bin/bash
 # ─────────────────────────────────────────────────────────────
-#  MoviYum — Deploy / Update script
+#  Mata3em — Deploy / Update script
 #  Run on the server after pushing a new version to GitHub:
-#    bash /var/www/moviyum/deploy/deploy.sh
+#    bash /var/www/Mata3em/deploy/deploy.sh
 # ─────────────────────────────────────────────────────────────
 
 set -e
-APP_DIR="/var/www/moviyum"
+APP_DIR="/var/www/Mata3em"
 
 echo "🚀 Starting deployment..."
 
 cd "$APP_DIR"
 
 # Put app in maintenance mode
-sudo -u www-data php artisan down --refresh=15 --secret="moviyum-up"
+sudo -u www-data php artisan down --refresh=15 --secret="Mata3em-up"
 
 # Pull latest code
 echo "📥 Pulling latest code..."
@@ -45,7 +45,7 @@ sudo -u www-data php artisan storage:link 2>/dev/null || true
 # Restart queue workers gracefully
 echo "🔄 Restarting queue workers..."
 sudo -u www-data php artisan queue:restart
-supervisorctl restart moviyum-worker:*
+supervisorctl restart Mata3em-worker:*
 
 # Bring app back online
 sudo -u www-data php artisan up

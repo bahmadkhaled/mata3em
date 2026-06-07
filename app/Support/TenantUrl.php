@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Support;
 
@@ -9,7 +9,7 @@ class TenantUrl
     public static function base(Tenant $tenant): string
     {
         $domain = $tenant->domains()->first()?->domain
-            ?? ($tenant->id.'.'.config('moviyum.tenant_domain_suffix'));
+            ?? ($tenant->id.'.'.config('Mata3em.tenant_domain_suffix'));
 
         $appUrl = config('app.url');
         $scheme = parse_url($appUrl, PHP_URL_SCHEME) ?: 'http';

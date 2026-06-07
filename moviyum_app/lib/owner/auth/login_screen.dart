@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -31,7 +31,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
   void _updateSlugPreview() {
     final slug = _tenantController.text.trim().toLowerCase();
     setState(() {
-      _slugPreview = slug.isEmpty ? '' : '$slug.moviyum.com';
+      _slugPreview = slug.isEmpty ? '' : '$slug.Mata3em.com';
     });
   }
 
@@ -78,7 +78,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
               children: [
                 const SizedBox(height: 48),
                 const Text(
-                  'MoviYum',
+                  'Mata3em',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 36,

@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Console\Commands;
 
@@ -11,7 +11,7 @@ use Illuminate\Support\Facades\Mail;
 
 class SendTrialEndingEmails extends Command
 {
-    protected $signature = 'moviyum:trial-ending-emails';
+    protected $signature = 'Mata3em:trial-ending-emails';
 
     protected $description = 'Send trial ending reminder emails to tenants whose trial ends within 3 days';
 

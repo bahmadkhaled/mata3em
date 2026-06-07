@@ -1,6 +1,6 @@
-@extends('layouts.marketing')
+﻿@extends('layouts.marketing')
 
-@section('title', 'Features — MoviYum')
+@section('title', 'Features — Mata3em')
 
 @section('content')
 
@@ -29,10 +29,10 @@
           ['Custom Brand Colors', 'Match your restaurant identity with brand colors and logos.', 'palette'],
           ['PDF Export', 'Export polished PDF menus from your live digital menu.', 'pdf'],
           ['Custom Domain', 'Use your own domain on Pro and Enterprise plans.', 'domain'],
-          ['White-label', 'Remove MoviYum branding on Enterprise.', 'tag'],
+          ['White-label', 'Remove Mata3em branding on Enterprise.', 'tag'],
           ['Mobile PWA', 'Installable menu experience on customer phones.', 'pwa'],
           ['Media Library', 'Upload high-res photos with automatic optimization.', 'photo'],
-          [config('moviyum.trial_days', 14).'-day Free Trial', 'Start free — no credit card required.', 'gift'],
+          [config('Mata3em.trial_days', 14).'-day Free Trial', 'Start free — no credit card required.', 'gift'],
         ];
       @endphp
 
@@ -78,7 +78,7 @@
   <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center section-reveal">
     <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Ready to go digital?</h2>
     <p class="text-gray-400 text-lg mb-8 max-w-xl mx-auto">
-      Start your {{ config('moviyum.trial_days', 14) }}-day free trial today — no credit card required.
+      Start your {{ config('Mata3em.trial_days', 14) }}-day free trial today — no credit card required.
     </p>
     <a href="{{ route('register') }}"
        class="inline-flex items-center justify-center px-8 py-4 bg-orange-500 text-white font-bold rounded-xl hover:bg-orange-600 transition-all orange-glow hover:scale-[1.02]">

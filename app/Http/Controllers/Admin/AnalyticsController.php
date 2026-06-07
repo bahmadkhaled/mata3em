@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Http\Controllers\Admin;
 
@@ -160,7 +160,7 @@ class AnalyticsController extends Controller
     {
         $stats = TenantStatsCollector::collect();
         $tenants = Tenant::query()->with('plan')->orderBy('name')->get();
-        $filename = 'moviyum-analytics-'.now()->format('Y-m-d').'.csv';
+        $filename = 'Mata3em-analytics-'.now()->format('Y-m-d').'.csv';
 
         return response()->streamDownload(function () use ($tenants, $stats) {
             $out = fopen('php://output', 'w');

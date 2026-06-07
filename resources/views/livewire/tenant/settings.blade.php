@@ -1,4 +1,4 @@
-<div x-data="{ tab: 'general' }">
+﻿<div x-data="{ tab: 'general' }">
     <div class="mb-6 flex gap-2 border-b border-gray-200">
         @foreach ([
             'general' => 'General',
@@ -76,7 +76,7 @@
                 <div class="flex items-center justify-between rounded-lg border border-gray-200 p-4">
                     <div>
                         <p class="font-medium text-gray-900">White-label mode</p>
-                        <p class="text-sm text-gray-500">Remove "Powered by MoviYum" from your menu</p>
+                        <p class="text-sm text-gray-500">Remove "Powered by Mata3em" from your menu</p>
                     </div>
                     <input type="checkbox" wire:model.live="whiteLabel" class="h-5 w-5 rounded border-gray-300 text-orange-500 focus:ring-orange-500">
                 </div>
@@ -121,13 +121,13 @@
 
     <div x-show="tab === 'domain'" x-cloak class="max-w-2xl rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
         @if (app(\App\Services\PlanLimits::class)->canUseCustomDomain())
-            <p class="text-sm text-gray-600">Point a CNAME to <strong>{{ config('moviyum.tenants_cname_target') }}</strong></p>
+            <p class="text-sm text-gray-600">Point a CNAME to <strong>{{ config('Mata3em.tenants_cname_target') }}</strong></p>
             <form wire:submit="saveCustomDomain" class="mt-4 space-y-3">
                 <input wire:model="custom_domain" type="text" placeholder="menu.myrestaurant.com" class="w-full rounded-lg border px-3 py-2 text-sm">
                 <button type="submit" class="rounded-lg bg-orange-500 px-4 py-2 text-sm text-white">Save domain</button>
             </form>
             @if ($custom_domain && $verification_token)
-                <p class="mt-4 rounded-lg bg-gray-50 p-3 text-xs">TXT _moviyum-verify.{{ $custom_domain }} = {{ $verification_token }}</p>
+                <p class="mt-4 rounded-lg bg-gray-50 p-3 text-xs">TXT _Mata3em-verify.{{ $custom_domain }} = {{ $verification_token }}</p>
                 <button type="button" wire:click="checkDomainVerification" class="mt-2 rounded-lg bg-gray-900 px-4 py-2 text-sm text-white">Verify domain</button>
             @endif
             @if (tenant('custom_domain_verified'))

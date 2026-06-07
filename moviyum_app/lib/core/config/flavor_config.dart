@@ -1,4 +1,4 @@
-import 'dart:io';
+﻿import 'dart:io';
 
 import 'package:flutter/foundation.dart';
 
@@ -14,7 +14,7 @@ class FlavorConfig {
 
   static String get apiBaseUrl {
     if (kReleaseMode) {
-      return 'https://moviyum.com/api/v1';
+      return 'https://Mata3em.com/api/v1';
     }
     if (Platform.isAndroid) {
       return 'http://10.0.2.2:8000/api/v1';

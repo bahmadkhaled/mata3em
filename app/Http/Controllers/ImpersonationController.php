@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Http\Controllers;
 
@@ -13,7 +13,7 @@ class ImpersonationController extends Controller
 {
     public function authenticate(Request $request): RedirectResponse
     {
-        if (! config('moviyum.impersonation_enabled')) {
+        if (! config('Mata3em.impersonation_enabled')) {
             abort(403);
         }
 

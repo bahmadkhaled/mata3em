@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
@@ -14,7 +14,7 @@
             <div class="mb-4 rounded-lg bg-red-50 p-3 text-sm text-red-700">{{ $errors->first() }}</div>
         @endif
         <div class="space-y-4">
-            <input type="email" name="email" value="{{ old('email', app()->isLocal() ? 'admin@moviyum.com' : '') }}" required class="w-full rounded-lg border px-3 py-2" placeholder="Email">
+            <input type="email" name="email" value="{{ old('email', app()->isLocal() ? 'admin@Mata3em.com' : '') }}" required class="w-full rounded-lg border px-3 py-2" placeholder="Email">
             <input type="password" name="password" @if(app()->isLocal()) value="password" @endif required class="w-full rounded-lg border px-3 py-2" placeholder="Password">
             <button type="submit" class="w-full rounded-lg bg-orange-600 py-2 text-white">Sign in</button>
             <p class="text-center text-sm">
@@ -23,7 +23,7 @@
         </div>
         @if (app()->isLocal())
             <p class="mt-4 text-center text-xs text-zinc-500">
-                Local dev: <span class="font-mono">admin@moviyum.com</span> / <span class="font-mono">password</span>
+                Local dev: <span class="font-mono">admin@Mata3em.com</span> / <span class="font-mono">password</span>
             </p>
         @endif
     </form>

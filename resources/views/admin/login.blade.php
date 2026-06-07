@@ -1,14 +1,14 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Admin sign in — MoviYum</title>
+    <title>Admin sign in — Mata3em</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="flex min-h-screen items-center justify-center bg-slate-900 px-4">
     <div class="w-full max-w-md rounded-xl border border-slate-700 bg-slate-800 p-8 shadow-xl">
-        <h1 class="text-center text-xl font-bold text-white">MoviYum Admin</h1>
+        <h1 class="text-center text-xl font-bold text-white">Mata3em Admin</h1>
         <p class="mt-1 text-center text-sm text-slate-400">Super admin sign in</p>
         <form method="POST" action="{{ route('admin.login.attempt') }}" class="mt-8 space-y-4">
             @csrf

@@ -1,6 +1,6 @@
-@extends('layouts.marketing')
+﻿@extends('layouts.marketing')
 
-@section('title', $post->title.' — MoviYum Blog')
+@section('title', $post->title.' — Mata3em Blog')
 
 @section('head')
 <style>

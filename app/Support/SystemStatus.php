@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Support;
 
@@ -9,7 +9,7 @@ class SystemStatus
 {
     public static function lastCentralBackup(): ?string
     {
-        $manifestPath = storage_path('app/backup/moviyum-central/manifest.txt');
+        $manifestPath = storage_path('app/backup/Mata3em-central/manifest.txt');
         if (! File::exists($manifestPath)) {
             $alt = storage_path('app/backups');
             $files = glob($alt.'/**/*.zip') ?: glob($alt.'/*.zip') ?: [];

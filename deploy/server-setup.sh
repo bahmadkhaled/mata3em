@@ -1,11 +1,11 @@
-#!/bin/bash
+﻿#!/bin/bash
 # ─────────────────────────────────────────────────────────────
-#  MoviYum — DigitalOcean Droplet Setup Script
+#  Mata3em — DigitalOcean Droplet Setup Script
 #  Run as root on a fresh Ubuntu 22.04 LTS Droplet:
 #    bash server-setup.sh YOUR_DOMAIN github_username github_repo
 #
 #  Example:
-#    bash server-setup.sh mata3em.com acme moviyum
+#    bash server-setup.sh mata3em.com acme Mata3em
 # ─────────────────────────────────────────────────────────────
 
 set -e
@@ -13,10 +13,10 @@ set -e
 DOMAIN="${1:?Usage: $0 YOUR_DOMAIN GITHUB_USER GITHUB_REPO}"
 GITHUB_USER="${2:?Usage: $0 YOUR_DOMAIN GITHUB_USER GITHUB_REPO}"
 GITHUB_REPO="${3:?Usage: $0 YOUR_DOMAIN GITHUB_USER GITHUB_REPO}"
-APP_DIR="/var/www/moviyum"
+APP_DIR="/var/www/Mata3em"
 
 echo "════════════════════════════════════════"
-echo " MoviYum Server Setup"
+echo " Mata3em Server Setup"
 echo " Domain : $DOMAIN"
 echo " Repo   : $GITHUB_USER/$GITHUB_REPO"
 echo "════════════════════════════════════════"
@@ -109,17 +109,17 @@ sudo -u www-data php artisan view:cache
 
 # ── 15. Configure Nginx ──────────────────────────────────────
 echo "▶ Configuring Nginx..."
-sed "s/YOUR_DOMAIN/$DOMAIN/g" "$APP_DIR/deploy/nginx.conf" > /etc/nginx/sites-available/moviyum
-ln -sf /etc/nginx/sites-available/moviyum /etc/nginx/sites-enabled/moviyum
+sed "s/YOUR_DOMAIN/$DOMAIN/g" "$APP_DIR/deploy/nginx.conf" > /etc/nginx/sites-available/Mata3em
+ln -sf /etc/nginx/sites-available/Mata3em /etc/nginx/sites-enabled/Mata3em
 rm -f /etc/nginx/sites-enabled/default
 nginx -t && systemctl reload nginx
 
 # ── 16. Configure Supervisor ─────────────────────────────────
 echo "▶ Configuring queue workers..."
-cp "$APP_DIR/deploy/supervisor.conf" /etc/supervisor/conf.d/moviyum.conf
+cp "$APP_DIR/deploy/supervisor.conf" /etc/supervisor/conf.d/Mata3em.conf
 supervisorctl reread
 supervisorctl update
-supervisorctl start moviyum-worker:*
+supervisorctl start Mata3em-worker:*
 
 # ── 17. Firewall ─────────────────────────────────────────────
 echo "▶ Configuring firewall..."

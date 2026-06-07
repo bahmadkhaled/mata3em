@@ -1,15 +1,15 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Setup — MoviYum</title>
+    <title>Setup — Mata3em</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     @livewireStyles
 </head>
 <body class="min-h-screen bg-gray-50">
     <div class="mx-auto max-w-2xl px-4 py-10">
-        <p class="text-center text-2xl font-bold text-orange-500">MoviYum</p>
+        <p class="text-center text-2xl font-bold text-orange-500">Mata3em</p>
 
         @php
             $steps = ['Restaurant info', 'First branch', 'First menu item', 'Generate QR'];

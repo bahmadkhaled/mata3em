@@ -1,6 +1,6 @@
-{
-    "name": "moviyum_app",
-    "short_name": "moviyum_app",
+﻿{
+    "name": "Mata3em_app",
+    "short_name": "Mata3em_app",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

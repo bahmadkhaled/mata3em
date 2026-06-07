@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Http\Controllers;
 
@@ -67,7 +67,7 @@ class MarketingController extends Controller
             'message' => ['required', 'string', 'max:5000'],
         ]);
 
-        Mail::to(config('moviyum.contact_email'))->queue(new ContactFormMail($validated));
+        Mail::to(config('Mata3em.contact_email'))->queue(new ContactFormMail($validated));
 
         return back()->with('success', 'Thanks! We\'ll get back to you within 24 hours.');
     }

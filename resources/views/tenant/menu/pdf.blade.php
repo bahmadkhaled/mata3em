@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="{{ $locale }}" dir="{{ $locale === 'ar' ? 'rtl' : 'ltr' }}">
 <head>
     <meta charset="utf-8">
@@ -41,7 +41,7 @@
         <p class="menu-title">Menu</p>
         <div class="accent-bar"></div>
         @unless($isWhiteLabel)
-            <p class="powered" style="margin-top:120px;">Powered by MoviYum</p>
+            <p class="powered" style="margin-top:120px;">Powered by Mata3em</p>
         @endunless
     </div>
 
@@ -72,7 +72,7 @@
     @endforeach
 
     @unless($isWhiteLabel)
-        <div class="powered">Menu powered by MoviYum</div>
+        <div class="powered">Menu powered by Mata3em</div>
     @endunless
 </body>
 </html>

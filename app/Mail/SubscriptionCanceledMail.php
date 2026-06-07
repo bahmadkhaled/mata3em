@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Mail;
 
@@ -24,7 +24,7 @@ class SubscriptionCanceledMail extends Mailable implements ShouldQueue
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Your MoviYum subscription has ended',
+            subject: 'Your Mata3em subscription has ended',
         );
     }
 

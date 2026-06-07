@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 Allow: /blog
 Allow: /features
@@ -7,4 +7,4 @@ Disallow: /admin
 Disallow: /dashboard
 Disallow: /onboarding
 Disallow: /api
-Sitemap: https://moviyum.com/sitemap.xml
+Sitemap: https://Mata3em.com/sitemap.xml

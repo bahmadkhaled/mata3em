@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace Database\Seeders;
 
@@ -10,7 +10,7 @@ class AdminSeeder extends Seeder
     public function run(): void
     {
         Admin::query()->updateOrCreate(
-            ['email' => 'admin@moviyum.com'],
+            ['email' => 'admin@Mata3em.com'],
             [
                 'name' => 'Super Admin',
                 'password' => 'password',

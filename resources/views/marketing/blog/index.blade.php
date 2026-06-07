@@ -1,6 +1,6 @@
-@extends('layouts.marketing')
+﻿@extends('layouts.marketing')
 
-@section('title', 'Blog — MoviYum')
+@section('title', 'Blog — Mata3em')
 
 @section('content')
 

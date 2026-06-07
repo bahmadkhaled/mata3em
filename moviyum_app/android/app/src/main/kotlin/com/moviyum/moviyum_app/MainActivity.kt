@@ -1,4 +1,4 @@
-package com.moviyum.moviyum_app
+﻿package com.Mata3em.Mata3em_app
 
 import io.flutter.embedding.android.FlutterActivity
 

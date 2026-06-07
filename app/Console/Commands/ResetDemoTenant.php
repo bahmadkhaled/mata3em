@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Console\Commands;
 
@@ -7,7 +7,7 @@ use Illuminate\Console\Command;
 
 class ResetDemoTenant extends Command
 {
-    protected $signature = 'moviyum:reset-demo';
+    protected $signature = 'Mata3em:reset-demo';
 
     protected $description = 'Reset the demo tenant sandbox data';
 

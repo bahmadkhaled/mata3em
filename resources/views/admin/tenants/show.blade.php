@@ -1,4 +1,4 @@
-@extends('layouts.admin')
+﻿@extends('layouts.admin')
 
 @section('title', $tenant->name)
 @section('content')
@@ -27,7 +27,7 @@
         </div>
     </div>
 
-    @if (config('moviyum.impersonation_enabled'))
+    @if (config('Mata3em.impersonation_enabled'))
         <div class="mt-8 rounded-xl border border-indigo-200 bg-indigo-50 p-6">
             <h3 class="font-semibold text-indigo-900">Support</h3>
             <form method="POST" action="{{ route('admin.tenants.impersonate', $tenant) }}" class="mt-3">

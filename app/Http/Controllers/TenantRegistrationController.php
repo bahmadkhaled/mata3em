@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Http\Controllers;
 
@@ -38,7 +38,7 @@ class TenantRegistrationController extends Controller
         ]);
 
         $slug = Str::lower($validated['slug']);
-        $domain = $slug.'.'.config('moviyum.tenant_domain_suffix');
+        $domain = $slug.'.'.config('Mata3em.tenant_domain_suffix');
 
         $tenant = DB::transaction(function () use ($validated, $slug, $domain) {
             $tenant = Tenant::query()->create([
@@ -85,7 +85,7 @@ class TenantRegistrationController extends Controller
             $trialDays,
         ));
 
-        Mail::to(config('moviyum.admin_email'))->queue(new NewTenantAdminMail(
+        Mail::to(config('Mata3em.admin_email'))->queue(new NewTenantAdminMail(
             $tenant,
             $validated['email'],
             $tenant->plan?->name ?? 'Trial',

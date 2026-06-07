@@ -1,4 +1,4 @@
-@extends('layouts.admin')
+﻿@extends('layouts.admin')
 
 @section('title', 'Tenants')
 @section('content')
@@ -62,7 +62,7 @@
                         <td class="px-4 py-3 text-slate-600">{{ $tenant->trial_ends_at?->format('M j, Y') ?? '—' }}</td>
                         <td class="px-4 py-3 text-end space-x-2">
                             <a href="{{ route('admin.tenants.show', $tenant) }}" class="font-medium text-indigo-600 hover:text-indigo-500">View</a>
-                            @if (config('moviyum.impersonation_enabled'))
+                            @if (config('Mata3em.impersonation_enabled'))
                                 <form method="POST" action="{{ route('admin.tenants.impersonate', $tenant) }}" class="inline">
                                     @csrf
                                     <button type="submit" class="text-sm text-indigo-600 hover:underline">Impersonate</button>

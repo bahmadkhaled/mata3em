@@ -1,4 +1,4 @@
-plugins {
+﻿plugins {
     id("com.android.application")
     id("kotlin-android")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.moviyum.moviyum_app"
+    namespace = "com.Mata3em.Mata3em_app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -20,7 +20,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.moviyum.moviyum_app"
+        applicationId = "com.Mata3em.Mata3em_app"
         minSdk = 23
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
@@ -31,13 +31,13 @@ android {
     productFlavors {
         create("owner") {
             dimension = "app"
-            applicationId = "com.moviyum.owner"
-            resValue("string", "app_name", "MoviYum Business")
+            applicationId = "com.Mata3em.owner"
+            resValue("string", "app_name", "Mata3em Business")
         }
         create("customer") {
             dimension = "app"
-            applicationId = "com.moviyum.customer"
-            resValue("string", "app_name", "MoviYum Menu")
+            applicationId = "com.Mata3em.customer"
+            resValue("string", "app_name", "Mata3em Menu")
         }
     }
 

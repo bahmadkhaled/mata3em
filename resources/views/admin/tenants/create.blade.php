@@ -1,4 +1,4 @@
-@extends('layouts.admin')
+﻿@extends('layouts.admin')
 
 @section('title', 'Add Tenant')
 
@@ -52,7 +52,7 @@
                                pattern="[a-z0-9]+(?:-[a-z0-9]+)*"
                                class="flex-1 px-3 py-2 text-sm bg-transparent outline-none">
                         <span class="flex items-center px-3 text-xs text-slate-400 bg-slate-50 border-l border-slate-200 whitespace-nowrap">
-                            .{{ config('moviyum.tenant_domain_suffix') }}
+                            .{{ config('Mata3em.tenant_domain_suffix') }}
                         </span>
                     </div>
                     @error('slug')<p class="mt-1 text-xs text-red-600">{{ $message }}</p>@enderror
@@ -94,9 +94,9 @@
                 <div>
                     <label for="trial_days" class="block text-sm font-medium text-slate-700 mb-1.5">
                         Trial days
-                        <span class="ml-1 font-normal text-slate-400 text-xs">(default: {{ config('moviyum.trial_days', 14) }})</span>
+                        <span class="ml-1 font-normal text-slate-400 text-xs">(default: {{ config('Mata3em.trial_days', 14) }})</span>
                     </label>
-                    <input type="number" id="trial_days" name="trial_days" value="{{ old('trial_days', config('moviyum.trial_days', 14)) }}"
+                    <input type="number" id="trial_days" name="trial_days" value="{{ old('trial_days', config('Mata3em.trial_days', 14)) }}"
                            min="0" max="365"
                            class="w-full rounded-lg border @error('trial_days') border-red-400 bg-red-50 @else border-slate-300 @enderror px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
                     @error('trial_days')<p class="mt-1 text-xs text-red-600">{{ $message }}</p>@enderror

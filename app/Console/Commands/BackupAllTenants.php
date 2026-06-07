@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Console\Commands;
 
@@ -9,7 +9,7 @@ use Illuminate\Support\Facades\Log;
 
 class BackupAllTenants extends Command
 {
-    protected $signature = 'moviyum:backup-tenants';
+    protected $signature = 'Mata3em:backup-tenants';
 
     protected $description = 'Backup all tenant databases using mysqldump';
 

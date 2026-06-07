@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Http\Middleware;
 
@@ -22,7 +22,7 @@ class InitializeTenancyForApi
             ], 400);
         }
 
-        $centralDomain = config('moviyum.central_domain', 'localhost');
+        $centralDomain = config('Mata3em.central_domain', 'localhost');
         $domain = Domain::query()
             ->where('domain', $slug.'.'.$centralDomain)
             ->first();

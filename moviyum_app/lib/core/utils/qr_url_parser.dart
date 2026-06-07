@@ -1,10 +1,10 @@
-class QrUrlParser {
+﻿class QrUrlParser {
   QrUrlParser._();
 
-  static bool isMoviyumMenuUrl(String url) => url.contains('/m/');
+  static bool isMata3emMenuUrl(String url) => url.contains('/m/');
 
   static String? extractToken(String url) {
-    if (!isMoviyumMenuUrl(url)) return null;
+    if (!isMata3emMenuUrl(url)) return null;
     final parts = url.split('/m/');
     if (parts.length < 2) return null;
     final token = parts.last.split('?').first.split('#').first;

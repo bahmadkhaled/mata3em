@@ -1,11 +1,11 @@
-version: '3.8'
+﻿version: '3.8'
 
 services:
   app:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: moviyum-app
+    container_name: Mata3em-app
     restart: unless-stopped
     environment:
       - APP_ENV=production
@@ -17,28 +17,28 @@ services:
       - mysql
       - redis
     networks:
-      - moviyum
+      - Mata3em
 
   nginx:
     image: nginx:alpine
-    container_name: moviyum-nginx
+    container_name: Mata3em-nginx
     restart: unless-stopped
     ports:
       - "80:80"
       - "443:443"
     volumes:
       - .:/var/www/html
-      - ./docker/nginx/moviyum.conf:/etc/nginx/conf.d/default.conf
+      - ./docker/nginx/Mata3em.conf:/etc/nginx/conf.d/default.conf
       - ./docker/certbot/conf:/etc/letsencrypt
       - ./docker/certbot/www:/var/www/certbot
     depends_on:
       - app
     networks:
-      - moviyum
+      - Mata3em
 
   mysql:
     image: mysql:8.0
-    container_name: moviyum-mysql
+    container_name: Mata3em-mysql
     restart: unless-stopped
     environment:
       MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
@@ -46,22 +46,22 @@ services:
       MYSQL_USER: ${DB_USERNAME}
       MYSQL_PASSWORD: ${DB_PASSWORD}
     volumes:
-      - moviyum-mysql-data:/var/lib/mysql
+      - Mata3em-mysql-data:/var/lib/mysql
     networks:
-      - moviyum
+      - Mata3em
 
   redis:
     image: redis:7-alpine
-    container_name: moviyum-redis
+    container_name: Mata3em-redis
     restart: unless-stopped
     networks:
-      - moviyum
+      - Mata3em
 
   queue:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: moviyum-queue
+    container_name: Mata3em-queue
     restart: unless-stopped
     command: php artisan queue:work redis --queue=tenants,default --sleep=3 --tries=3 --timeout=90
     volumes:
@@ -70,13 +70,13 @@ services:
       - mysql
       - redis
     networks:
-      - moviyum
+      - Mata3em
 
   scheduler:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: moviyum-scheduler
+    container_name: Mata3em-scheduler
     restart: unless-stopped
     command: sh -c "while true; do php artisan schedule:run --no-interaction; sleep 60; done"
     volumes:
@@ -85,19 +85,19 @@ services:
       - mysql
       - redis
     networks:
-      - moviyum
+      - Mata3em
 
   certbot:
     image: certbot/certbot
-    container_name: moviyum-certbot
+    container_name: Mata3em-certbot
     volumes:
       - ./docker/certbot/conf:/etc/letsencrypt
       - ./docker/certbot/www:/var/www/certbot
     entrypoint: "/bin/sh -c 'trap exit TERM; while :; do certbot renew; sleep 12h; done'"
 
 volumes:
-  moviyum-mysql-data:
+  Mata3em-mysql-data:
 
 networks:
-  moviyum:
+  Mata3em:
     driver: bridge

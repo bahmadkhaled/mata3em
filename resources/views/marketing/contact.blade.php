@@ -1,4 +1,4 @@
-@extends('layouts.marketing')
+﻿@extends('layouts.marketing')
 
 @section('title', 'Contact')
 
@@ -13,7 +13,7 @@
                     Questions about pricing, onboarding, or enterprise? We're here to help MENA restaurants go digital.
                 </p>
                 <p class="mt-6">
-                    <a href="mailto:{{ config('moviyum.contact_email') }}" class="font-medium text-orange-500 hover:text-orange-600">{{ config('moviyum.contact_email') }}</a>
+                    <a href="mailto:{{ config('Mata3em.contact_email') }}" class="font-medium text-orange-500 hover:text-orange-600">{{ config('Mata3em.contact_email') }}</a>
                 </p>
             </div>
             <div class="rounded-2xl border border-gray-100 bg-white p-8 shadow-xl md:p-10">

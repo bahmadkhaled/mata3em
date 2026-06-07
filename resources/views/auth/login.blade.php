@@ -1,14 +1,14 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sign in — MoviYum</title>
+    <title>Sign in — Mata3em</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="flex min-h-screen items-center justify-center bg-gray-50 p-4">
     <div class="w-full max-w-md">
-        <a href="{{ route('home') }}" class="mb-6 block text-center text-xl font-bold text-orange-500">MoviYum</a>
+        <a href="{{ route('home') }}" class="mb-6 block text-center text-xl font-bold text-orange-500">Mata3em</a>
         <form method="POST" action="{{ route('login') }}" class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
             @csrf
             <h1 class="text-xl font-bold text-gray-900">Sign in</h1>

@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Http\Controllers\Admin;
 
@@ -14,7 +14,7 @@ class ImpersonationController extends Controller
 {
     public function start(Request $request, string $tenantId): RedirectResponse
     {
-        if (! config('moviyum.impersonation_enabled')) {
+        if (! config('Mata3em.impersonation_enabled')) {
             abort(403, 'Impersonation is disabled.');
         }
 

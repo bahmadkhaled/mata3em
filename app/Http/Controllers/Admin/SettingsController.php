@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Http\Controllers\Admin;
 
@@ -18,7 +18,7 @@ class SettingsController extends Controller
             'platformColor'   => AppSetting::get('platform_color', '#e8470a'),
             'platformLogo'    => AppSetting::get('platform_logo'),
             'contactEmail'    => AppSetting::get('contact_email', ''),
-            'trialDays'       => AppSetting::get('trial_days', config('moviyum.trial_days', 14)),
+            'trialDays'       => AppSetting::get('trial_days', config('Mata3em.trial_days', 14)),
         ]);
     }
 

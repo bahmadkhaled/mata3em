@@ -1,15 +1,15 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}" dir="{{ app()->getLocale() === 'ar' ? 'rtl' : 'ltr' }}">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>MoviYum — Digital restaurant menus</title>
+    <title>Mata3em — Digital restaurant menus</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="bg-white text-gray-900 antialiased">
     <nav class="border-b border-gray-200 bg-white">
         <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-            <a href="{{ route('home') }}" class="text-xl font-bold text-orange-500">MoviYum</a>
+            <a href="{{ route('home') }}" class="text-xl font-bold text-orange-500">Mata3em</a>
             <div class="flex items-center gap-3">
                 <a href="{{ route('login') }}" class="text-sm font-medium text-gray-600 hover:text-gray-900">Sign in</a>
                 <a href="{{ route('register') }}" class="rounded-lg bg-orange-500 px-4 py-2 text-sm font-medium text-white hover:bg-orange-600">Start free</a>
@@ -107,7 +107,7 @@
 
     <footer class="border-t border-gray-200 bg-gray-50 py-8">
         <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 sm:flex-row">
-            <p class="text-sm text-gray-500">© {{ date('Y') }} MoviYum. All rights reserved.</p>
+            <p class="text-sm text-gray-500">© {{ date('Y') }} Mata3em. All rights reserved.</p>
             <div class="flex gap-6 text-sm text-gray-500">
                 <a href="#" class="hover:text-gray-900">Terms</a>
                 <a href="#" class="hover:text-gray-900">Privacy</a>

@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace Database\Seeders;
 
@@ -227,7 +227,7 @@ class BulkTenantSeeder extends Seeder
                 'is_active'     => true,
             ]);
 
-            $domain = $data['id'] . '.' . config('moviyum.tenant_domain_suffix', 'localhost');
+            $domain = $data['id'] . '.' . config('Mata3em.tenant_domain_suffix', 'localhost');
             $tenant->domains()->create(['domain' => $domain]);
             $tenant->put('email', $data['email']);
             $tenant->put('onboarding_completed', true);

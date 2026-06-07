@@ -1,4 +1,4 @@
-import 'package:dio/dio.dart';
+﻿import 'package:dio/dio.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/api/api_endpoints.dart';
@@ -39,7 +39,7 @@ class AuthNotifier extends AsyncNotifier<User?> {
         data: {
           'email': email.trim(),
           'password': password,
-          'device_name': 'MoviYum Owner App',
+          'device_name': 'Mata3em Owner App',
         },
       );
       final data = res.data['data'] as Map<String, dynamic>;

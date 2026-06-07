@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
@@ -14,7 +14,7 @@ return new class extends Migration
             $table->string('slug')->unique();
             $table->text('excerpt')->nullable();
             $table->longText('content');
-            $table->string('author_name')->default('MoviYum Team');
+            $table->string('author_name')->default('Mata3em Team');
             $table->string('cover_image')->nullable();
             $table->timestamp('published_at')->nullable();
             $table->boolean('is_published')->default(false);

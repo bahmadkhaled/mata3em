@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Mail;
 
@@ -21,7 +21,7 @@ class ContactFormMail extends Mailable implements ShouldQueue
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'MoviYum contact: '.($this->data['name'] ?? 'Visitor'),
+            subject: 'Mata3em contact: '.($this->data['name'] ?? 'Visitor'),
         );
     }
 

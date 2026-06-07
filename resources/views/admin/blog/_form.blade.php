@@ -1,4 +1,4 @@
-<form method="POST" action="{{ $action }}" enctype="multipart/form-data" class="max-w-2xl space-y-4 rounded-xl border bg-white p-6">
+﻿<form method="POST" action="{{ $action }}" enctype="multipart/form-data" class="max-w-2xl space-y-4 rounded-xl border bg-white p-6">
     @csrf
     @if ($method !== 'POST') @method($method) @endif
     <div>
@@ -23,7 +23,7 @@
     </div>
     <div>
         <label class="text-sm font-medium">Author</label>
-        <input name="author_name" value="{{ old('author_name', $post?->author_name ?? 'MoviYum Team') }}" class="mt-1 w-full rounded-lg border px-3 py-2">
+        <input name="author_name" value="{{ old('author_name', $post?->author_name ?? 'Mata3em Team') }}" class="mt-1 w-full rounded-lg border px-3 py-2">
     </div>
     <div>
         <label class="text-sm font-medium">Published at</label>

@@ -1,4 +1,4 @@
-@php
+﻿@php
     $day = strtolower(now()->format('l'));
     $hours = $branch->opening_hours[$day] ?? null;
     $isOpen = false;
@@ -25,7 +25,7 @@
     @if ($isWhiteLabel)
         <title>{{ $branchName }}</title>
     @else
-        <title>{{ $branchName }} | MoviYum</title>
+        <title>{{ $branchName }} | Mata3em</title>
     @endif
     <meta name="description" content="{{ $branch->getTranslation('address', $locale) ?: $branchName }} — Digital menu">
     <meta name="robots" content="index, follow">
@@ -105,11 +105,11 @@
         },
         init() {
             try {
-                const saved = localStorage.getItem('moviyum_cart');
+                const saved = localStorage.getItem('Mata3em_cart');
                 if (saved) this.cart = JSON.parse(saved);
             } catch (e) {}
             this.$watch('cart', (value) => {
-                localStorage.setItem('moviyum_cart', JSON.stringify(value));
+                localStorage.setItem('Mata3em_cart', JSON.stringify(value));
             }, { deep: true });
         }
     }"
@@ -352,7 +352,7 @@
 
     @unless($isWhiteLabel)
         <footer class="py-4 text-center text-xs text-gray-400">
-            Powered by <a href="https://moviyum.com" class="underline">MoviYum</a>
+            Powered by <a href="https://Mata3em.com" class="underline">Mata3em</a>
         </footer>
     @endunless
 
@@ -397,9 +397,9 @@
                 .then(() => console.log('SW registered'))
                 .catch((err) => console.error('SW failed', err));
         }
-        localStorage.setItem('moviyum_last_visit', new Date().toISOString());
-        localStorage.setItem('moviyum_branch', @js($branchName));
-        localStorage.setItem('moviyum_lang', @js($locale));
+        localStorage.setItem('Mata3em_last_visit', new Date().toISOString());
+        localStorage.setItem('Mata3em_branch', @js($branchName));
+        localStorage.setItem('Mata3em_lang', @js($locale));
     </script>
 </body>
 </html>

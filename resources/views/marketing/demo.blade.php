@@ -1,11 +1,11 @@
-@extends('layouts.marketing')
+﻿@extends('layouts.marketing')
 
-@section('title', 'Try MoviYum Live')
+@section('title', 'Try Mata3em Live')
 
 @section('content')
 <section class="bg-white py-20">
     <div class="mx-auto max-w-3xl px-4 text-center">
-        <h1 class="text-4xl font-black text-gray-900 lg:text-5xl">Try MoviYum Live</h1>
+        <h1 class="text-4xl font-black text-gray-900 lg:text-5xl">Try Mata3em Live</h1>
         <p class="mx-auto mt-4 max-w-xl text-lg text-gray-600">
             Explore a fully loaded demo restaurant — digital menu, owner dashboard, and analytics.
         </p>

@@ -1,4 +1,4 @@
-# MoviYum
+﻿# Mata3em
 
 Multi-tenant digital restaurant menus with QR codes, analytics, and Stripe billing.
 
@@ -11,7 +11,7 @@ Multi-tenant digital restaurant menus with QR codes, analytics, and Stripe billi
 ## Getting Started
 
 ```bash
-git clone <repo-url> moviyum && cd moviyum
+git clone <repo-url> Mata3em && cd Mata3em
 composer install
 cp .env.example .env
 php artisan key:generate
@@ -35,8 +35,8 @@ Add to your hosts file for the demo tenant:
 Tenant URLs: `{slug}.{TENANT_DOMAIN_SUFFIX}` (e.g. `demo.localhost:8000`).
 
 Central app: `http://localhost:8000`  
-Super admin: `http://localhost:8000/admin` (default: `admin@moviyum.com` / `password`)  
-Demo sandbox: `http://localhost:8000/demo` → `demo@moviyum.com` / `demo1234`
+Super admin: `http://localhost:8000/admin` (default: `admin@Mata3em.com` / `password`)  
+Demo sandbox: `http://localhost:8000/demo` → `demo@Mata3em.com` / `demo1234`
 
 ## Stripe
 
@@ -94,15 +94,15 @@ stripe trigger invoice.payment_failed
 Add a wildcard DNS A record:
 
 ```
-*.moviyum.com → your server IP
+*.Mata3em.com → your server IP
 ```
 
 Set in `.env`:
 
 ```
-CENTRAL_DOMAIN=moviyum.com
-TENANT_DOMAIN_SUFFIX=moviyum.com
-APP_URL=https://moviyum.com
+CENTRAL_DOMAIN=Mata3em.com
+TENANT_DOMAIN_SUFFIX=Mata3em.com
+APP_URL=https://Mata3em.com
 ```
 
 ### Nginx (wildcard subdomain)
@@ -110,8 +110,8 @@ APP_URL=https://moviyum.com
 ```nginx
 server {
     listen 80;
-    server_name *.moviyum.com moviyum.com;
-    root /var/www/moviyum/public;
+    server_name *.Mata3em.com Mata3em.com;
+    root /var/www/Mata3em/public;
     index index.php;
     location / { try_files $uri $uri/ /index.php?$query_string; }
     location ~ \.php$ {
@@ -182,11 +182,11 @@ Set `QUEUE_CONNECTION=redis`, `REDIS_HOST=redis`, `CACHE_STORE=redis`, `SESSION_
 php artisan schedule:work
 ```
 
-Or add to cron: `* * * * * php /var/www/moviyum/artisan schedule:run`
+Or add to cron: `* * * * * php /var/www/Mata3em/artisan schedule:run`
 
-- `moviyum:trial-ending-emails` — daily at 09:00
-- `moviyum:suspend-expired-trials` — daily at midnight
-- `moviyum:reset-demo` — daily at 04:00 (demo sandbox reset)
+- `Mata3em:trial-ending-emails` — daily at 09:00
+- `Mata3em:suspend-expired-trials` — daily at midnight
+- `Mata3em:reset-demo` — daily at 04:00 (demo sandbox reset)
 
 ## Custom domains & SSL (Caddy)
 
@@ -198,13 +198,13 @@ For on-demand TLS, Caddy can ask the app which domains are allowed:
     ask http://localhost:8000/api/domain-check
   }
 }
-*.moviyum.com, moviyum.com {
+*.Mata3em.com, Mata3em.com {
   tls { on_demand }
   reverse_proxy localhost:8000
 }
 ```
 
-Tenants on Pro/Enterprise add a CNAME to `tenants.moviyum.com` and verify via Settings → Custom Domain.
+Tenants on Pro/Enterprise add a CNAME to `tenants.Mata3em.com` and verify via Settings → Custom Domain.
 
 ## Production Deployment
 
@@ -213,8 +213,8 @@ Tenants on Pro/Enterprise add a CNAME to `tenants.moviyum.com` and verify via Se
 - Ubuntu 22.04 LTS
 - Docker + Docker Compose v2
 - 2 vCPUs, 4GB RAM minimum (DigitalOcean Droplet $24/mo)
-- Domain: `moviyum.com` pointing to server IP
-- Wildcard DNS: `*.moviyum.com` pointing to same IP
+- Domain: `Mata3em.com` pointing to server IP
+- Wildcard DNS: `*.Mata3em.com` pointing to same IP
 
 ### First deploy
 
@@ -223,8 +223,8 @@ Tenants on Pro/Enterprise add a CNAME to `tenants.moviyum.com` and verify via Se
 ssh ubuntu@{SERVER_IP}
 
 # 2. Clone repo
-git clone https://github.com/yourusername/moviyum.git /var/www/moviyum
-cd /var/www/moviyum
+git clone https://github.com/yourusername/Mata3em.git /var/www/Mata3em
+cd /var/www/Mata3em
 
 # 3. Environment setup
 cp .env.example .env
@@ -239,18 +239,18 @@ docker run --rm \
   certbot/certbot certonly \
   --manual \
   --preferred-challenges=dns \
-  -d moviyum.com \
-  -d *.moviyum.com
+  -d Mata3em.com \
+  -d *.Mata3em.com
 
 # 6. Restart nginx after cert
-docker restart moviyum-nginx
+docker restart Mata3em-nginx
 
 # 7. Run migrations and seed
-docker exec moviyum-app php artisan migrate --force
-docker exec moviyum-app php artisan db:seed --force
+docker exec Mata3em-app php artisan migrate --force
+docker exec Mata3em-app php artisan db:seed --force
 
 # 8. Seed demo tenant
-docker exec moviyum-app php artisan db:seed --class=DemoSeeder
+docker exec Mata3em-app php artisan db:seed --class=DemoSeeder
 ```
 
 ### GitHub secrets
@@ -260,7 +260,7 @@ docker exec moviyum-app php artisan db:seed --class=DemoSeeder
 
 ### S3 / Cloudflare R2 setup
 
-1. Create Cloudflare R2 bucket named `moviyum-media`
+1. Create Cloudflare R2 bucket named `Mata3em-media`
 2. Generate API token with R2 write permissions
 3. Set in `.env`:
 
@@ -268,9 +268,9 @@ docker exec moviyum-app php artisan db:seed --class=DemoSeeder
 AWS_ACCESS_KEY_ID={R2_access_key}
 AWS_SECRET_ACCESS_KEY={R2_secret}
 AWS_DEFAULT_REGION=auto
-AWS_BUCKET=moviyum-media
+AWS_BUCKET=Mata3em-media
 AWS_ENDPOINT=https://{account_id}.r2.cloudflarestorage.com
-AWS_URL=https://media.moviyum.com
+AWS_URL=https://media.Mata3em.com
 MEDIA_DISK=s3
 ```
 

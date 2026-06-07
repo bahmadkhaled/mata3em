@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace Tests\Helpers;
 
@@ -30,7 +30,7 @@ class TenantTestHelper
             ]
         );
 
-        $centralDomain = config('moviyum.central_domain', 'localhost');
+        $centralDomain = config('Mata3em.central_domain', 'localhost');
 
         $tenant = Tenant::create([
             'id' => $slug,

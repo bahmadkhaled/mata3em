@@ -1,6 +1,6 @@
-@extends('layouts.marketing')
+﻿@extends('layouts.marketing')
 
-@section('title', 'Pricing — MoviYum')
+@section('title', 'Pricing — Mata3em')
 
 @section('content')
 
@@ -51,11 +51,11 @@
       <div class="divide-y divide-gray-100 border-y border-gray-100">
         @foreach ([
           ['Can I switch plans later?', 'Yes. Upgrade or downgrade anytime from your billing settings. Changes apply on your next billing cycle.'],
-          ['Is there a free trial?', 'Every plan includes a '.config('moviyum.trial_days', 14).'-day free trial. No credit card required to start.'],
+          ['Is there a free trial?', 'Every plan includes a '.config('Mata3em.trial_days', 14).'-day free trial. No credit card required to start.'],
           ['Do you support Arabic menus?', 'Yes. Pro and Enterprise plans support Arabic, English, and French on the same menu.'],
           ['What payment methods do you accept?', 'We accept major credit cards and digital wallets via Stripe, including Apple Pay and Google Pay.'],
           ['Can I cancel anytime?', 'Yes. Cancel from your dashboard at any time. Your menu stays active until the end of your billing period.'],
-          ['Do you offer refunds?', 'We offer a full refund within the first 7 days if MoviYum is not the right fit for your restaurant.'],
+          ['Do you offer refunds?', 'We offer a full refund within the first 7 days if Mata3em is not the right fit for your restaurant.'],
           ['Is my data secure?', 'All data is encrypted in transit and at rest. We host on secure infrastructure with daily backups.'],
           ['Do you offer onboarding help?', 'Yes. Pro and Enterprise customers get priority onboarding support to get your menu live quickly.'],
         ] as $i => [$question, $answer])

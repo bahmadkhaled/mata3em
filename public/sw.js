@@ -1,6 +1,6 @@
-const STATIC_CACHE = 'moviyum-v1';
-const IMAGE_CACHE = 'moviyum-images';
-const PAGE_CACHE = 'moviyum-pages';
+﻿const STATIC_CACHE = 'Mata3em-v1';
+const IMAGE_CACHE = 'Mata3em-images';
+const PAGE_CACHE = 'Mata3em-pages';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

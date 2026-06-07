@@ -1,20 +1,20 @@
-services:
+﻿services:
   mysql:
     image: mysql:8.0
-    container_name: moviyum-mysql
+    container_name: Mata3em-mysql
     restart: unless-stopped
     ports:
       - "${FORWARD_DB_PORT:-3306}:3306"
     environment:
-      MYSQL_DATABASE: moviyum
-      MYSQL_USER: moviyum
+      MYSQL_DATABASE: Mata3em
+      MYSQL_USER: Mata3em
       MYSQL_PASSWORD: secret
       MYSQL_ROOT_PASSWORD: secret
     volumes:
-      - moviyum-mysql-data:/var/lib/mysql
+      - Mata3em-mysql-data:/var/lib/mysql
       - ./docker/mysql:/docker-entrypoint-initdb.d:ro
     healthcheck:
-      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-umoviyum", "-psecret"]
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uMata3em", "-psecret"]
       interval: 5s
       timeout: 5s
       retries: 10
@@ -35,4 +35,4 @@ services:
     env_file: .env
 
 volumes:
-  moviyum-mysql-data:
+  Mata3em-mysql-data:

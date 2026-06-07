@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Mail;
 
@@ -25,7 +25,7 @@ class WelcomeTenantMail extends Mailable implements ShouldQueue
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Welcome to MoviYum — Your menu is ready 🎉',
+            subject: 'Welcome to Mata3em — Your menu is ready 🎉',
         );
     }
 

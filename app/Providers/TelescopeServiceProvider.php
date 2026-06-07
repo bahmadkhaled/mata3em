@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Providers;
 
@@ -47,7 +47,7 @@ class TelescopeServiceProvider extends TelescopeApplicationServiceProvider
     {
         Gate::define('viewTelescope', function ($user = null) {
             return in_array(optional($user)->email, [
-                config('moviyum.admin_email'),
+                config('Mata3em.admin_email'),
             ]);
         });
     }

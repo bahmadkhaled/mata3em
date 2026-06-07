@@ -1,4 +1,4 @@
-name: Deploy MoviYum
+﻿name: Deploy Mata3em
 
 on:
   push:
@@ -12,7 +12,7 @@ jobs:
         image: mysql:8.0
         env:
           MYSQL_ROOT_PASSWORD: password
-          MYSQL_DATABASE: moviyum_test
+          MYSQL_DATABASE: Mata3em_test
         ports: ['3306:3306']
         options: >-
           --health-cmd="mysqladmin ping"
@@ -43,7 +43,7 @@ jobs:
           cp .env.example .env
           php artisan key:generate
           sed -i 's/DB_CONNECTION=.*/DB_CONNECTION=mysql/' .env
-          sed -i 's/DB_DATABASE=.*/DB_DATABASE=moviyum_test/' .env
+          sed -i 's/DB_DATABASE=.*/DB_DATABASE=Mata3em_test/' .env
           sed -i 's/DB_USERNAME=.*/DB_USERNAME=root/' .env
           sed -i 's/DB_PASSWORD=.*/DB_PASSWORD=password/' .env
 
@@ -69,29 +69,29 @@ jobs:
           key:      ${{ secrets.SERVER_SSH_KEY }}
           script: |
             set -e
-            cd /var/www/moviyum
+            cd /var/www/Mata3em
 
             echo "Pulling latest code..."
             git pull origin main
 
             echo "Installing PHP dependencies..."
-            docker exec moviyum-app composer install --no-dev --optimize-autoloader
+            docker exec Mata3em-app composer install --no-dev --optimize-autoloader
 
             echo "Building assets..."
-            docker exec moviyum-app npm ci
-            docker exec moviyum-app npm run build
+            docker exec Mata3em-app npm ci
+            docker exec Mata3em-app npm run build
 
             echo "Running migrations..."
-            docker exec moviyum-app php artisan migrate --force
-            docker exec moviyum-app php artisan tenants:migrate --force
+            docker exec Mata3em-app php artisan migrate --force
+            docker exec Mata3em-app php artisan tenants:migrate --force
 
             echo "Clearing caches..."
-            docker exec moviyum-app php artisan config:cache
-            docker exec moviyum-app php artisan route:cache
-            docker exec moviyum-app php artisan view:cache
-            docker exec moviyum-app php artisan event:cache
+            docker exec Mata3em-app php artisan config:cache
+            docker exec Mata3em-app php artisan route:cache
+            docker exec Mata3em-app php artisan view:cache
+            docker exec Mata3em-app php artisan event:cache
 
             echo "Restarting queue worker..."
-            docker restart moviyum-queue
+            docker restart Mata3em-queue
 
             echo "Deployment complete!"

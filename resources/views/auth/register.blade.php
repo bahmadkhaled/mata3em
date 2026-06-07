@@ -1,14 +1,14 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Register — MoviYum</title>
+    <title>Register — Mata3em</title>
     @vite(['resources/css/app.css', 'resources/js/alpine.js'])
 </head>
 <body class="min-h-screen bg-gray-50 py-12">
     <div class="mx-auto max-w-lg px-4">
-        <a href="{{ route('home') }}" class="mb-6 inline-block text-xl font-bold text-orange-500">MoviYum</a>
+        <a href="{{ route('home') }}" class="mb-6 inline-block text-xl font-bold text-orange-500">Mata3em</a>
 
         <form method="POST" action="{{ route('register') }}"
               x-data="{
@@ -39,7 +39,7 @@
                     <label class="block text-sm font-medium text-gray-700">URL slug</label>
                     <input name="slug" x-model="slug" @input="slugManual = true" required pattern="[a-z0-9]+(?:-[a-z0-9]+)*"
                            class="mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 font-mono text-sm">
-                    <p class="mt-1 text-xs text-gray-500"><span x-text="slug || 'your-slug'"></span>.moviyum.com</p>
+                    <p class="mt-1 text-xs text-gray-500"><span x-text="slug || 'your-slug'"></span>.Mata3em.com</p>
                 </div>
                 <div>
                     <label class="block text-sm font-medium text-gray-700">Phone</label>

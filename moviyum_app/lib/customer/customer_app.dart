@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -13,7 +13,7 @@ class CustomerApp extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final router = ref.watch(customerRouterProvider);
     return MaterialApp.router(
-      title: 'MoviYum Menu',
+      title: 'Mata3em Menu',
       theme: customerTheme,
       routerConfig: router,
       debugShowCheckedModeBanner: false,

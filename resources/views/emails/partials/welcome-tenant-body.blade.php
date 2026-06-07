@@ -1,5 +1,5 @@
-<h1 style="margin:0 0 16px;font-size:22px;color:#111827;">Hi {{ $ownerName }}, your digital menu is live!</h1>
-<p style="margin:0 0 24px;color:#4b5563;">Welcome to MoviYum. Your restaurant <strong>{{ $tenant->name }}</strong> is ready to go.</p>
+﻿<h1 style="margin:0 0 16px;font-size:22px;color:#111827;">Hi {{ $ownerName }}, your digital menu is live!</h1>
+<p style="margin:0 0 24px;color:#4b5563;">Welcome to Mata3em. Your restaurant <strong>{{ $tenant->name }}</strong> is ready to go.</p>
 <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 24px;">
     <tr>
         <td style="border-radius:8px;background-color:#f97316;">

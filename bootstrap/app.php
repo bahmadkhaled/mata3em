@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
@@ -11,11 +11,11 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withSchedule(function (\Illuminate\Console\Scheduling\Schedule $schedule) {
-        $schedule->command('moviyum:trial-ending-emails')->dailyAt('09:00');
-        $schedule->command('moviyum:suspend-expired-trials')->dailyAt('00:00');
+        $schedule->command('Mata3em:trial-ending-emails')->dailyAt('09:00');
+        $schedule->command('Mata3em:suspend-expired-trials')->dailyAt('00:00');
         $schedule->command('backup:run')->dailyAt('02:00');
-        $schedule->command('moviyum:backup-tenants')->dailyAt('03:00');
-        $schedule->command('moviyum:reset-demo')->dailyAt('04:00');
+        $schedule->command('Mata3em:backup-tenants')->dailyAt('03:00');
+        $schedule->command('Mata3em:reset-demo')->dailyAt('04:00');
     })
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->append(\App\Http\Middleware\SecurityHeaders::class);

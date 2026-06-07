@@ -1,11 +1,11 @@
-<?php
+﻿<?php
 
 use App\Http\Controllers\Api\V1;
 use Illuminate\Support\Facades\Route;
 
 Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::get('/', fn () => response()->json([
-        'name' => 'MoviYum API',
+        'name' => 'Mata3em API',
         'version' => 'v1',
         'endpoints' => [
             'POST /api/v1/auth/login',

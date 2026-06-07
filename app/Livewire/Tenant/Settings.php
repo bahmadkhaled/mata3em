@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Livewire\Tenant;
 
@@ -68,7 +68,7 @@ class Settings extends Component
         $tenant = tenant();
         $domain = (string) ($tenant->custom_domain ?? '');
         $token = (string) ($tenant->custom_domain_verification_token ?? '');
-        $target = config('moviyum.tenants_cname_target');
+        $target = config('Mata3em.tenants_cname_target');
 
         if ($domain === '' || $token === '') {
             $this->dispatch('toast', message: 'Save a custom domain first.', type: 'error');
@@ -86,7 +86,7 @@ class Settings extends Component
             }
         }
 
-        $txtHost = '_moviyum-verify.'.$domain;
+        $txtHost = '_Mata3em-verify.'.$domain;
         $txtOk = false;
         $txtRecords = @dns_get_record($txtHost, DNS_TXT) ?: [];
 

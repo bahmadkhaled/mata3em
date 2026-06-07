@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -44,11 +44,11 @@ class _ScanScreenState extends ConsumerState<ScanScreen>
     final raw = capture.barcodes.firstOrNull?.rawValue;
     if (raw == null) return;
 
-    if (!QrUrlParser.isMoviyumMenuUrl(raw)) {
+    if (!QrUrlParser.isMata3emMenuUrl(raw)) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(
-            content: Text('This QR code is not a MoviYum menu'),
+            content: Text('This QR code is not a Mata3em menu'),
           ),
         );
       }
@@ -135,7 +135,7 @@ class _ScanScreenState extends ConsumerState<ScanScreen>
                 const Padding(
                   padding: EdgeInsets.all(16),
                   child: Text(
-                    'MoviYum',
+                    'Mata3em',
                     style: TextStyle(
                       color: Colors.white,
                       fontSize: 28,

@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Console\Commands;
 
@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\File;
 
 class SuspendExpiredTrials extends Command
 {
-    protected $signature = 'moviyum:suspend-expired-trials';
+    protected $signature = 'Mata3em:suspend-expired-trials';
 
     protected $description = 'Suspend tenants with expired trials and no active subscription';
 

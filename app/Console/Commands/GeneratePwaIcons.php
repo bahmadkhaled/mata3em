@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Console\Commands;
 
@@ -6,7 +6,7 @@ use Illuminate\Console\Command;
 
 class GeneratePwaIcons extends Command
 {
-    protected $signature = 'moviyum:generate-pwa-icons';
+    protected $signature = 'Mata3em:generate-pwa-icons';
 
     protected $description = 'Generate default PWA icons (orange circle with M)';
 
