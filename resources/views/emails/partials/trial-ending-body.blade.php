@@ -1,4 +1,4 @@
-﻿<h1 style="margin:0 0 16px;font-size:22px;color:#111827;">Your trial ends in 3 days</h1>
+<h1 style="margin:0 0 16px;font-size:22px;color:#111827;">Your trial ends in 3 days</h1>
 <p style="margin:0 0 16px;color:#4b5563;">Hi {{ $tenant->name }}, your Mata3em trial ends on <strong>{{ $tenant->trial_ends_at?->format('M j, Y') }}</strong>. Subscribe now to keep your menu online.</p>
 <p style="margin:0 0 16px;color:#4b5563;">Without a subscription you may lose:</p>
 <ul style="margin:0 0 24px;padding-left:20px;color:#4b5563;">

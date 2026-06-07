@@ -1,4 +1,4 @@
-﻿@extends('layouts.marketing')
+@extends('layouts.marketing')
 
 @section('title', 'Pricing — Mata3em')
 

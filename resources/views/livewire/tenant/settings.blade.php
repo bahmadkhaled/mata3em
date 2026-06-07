@@ -1,4 +1,4 @@
-﻿<div x-data="{ tab: 'general' }">
+<div x-data="{ tab: 'general' }">
     <div class="mb-6 flex gap-2 border-b border-gray-200">
         @foreach ([
             'general' => 'General',

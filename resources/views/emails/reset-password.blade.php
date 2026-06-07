@@ -1,4 +1,4 @@
-﻿@component('emails.layout', ['subject' => 'Reset your Mata3em password'])
+@component('emails.layout', ['subject' => 'Reset your Mata3em password'])
     <h1 style="margin:0 0 16px;font-size:22px;color:#111827;">Reset your password</h1>
     <p style="margin:0 0 16px;color:#4b5563;">Hi {{ $user->name }},</p>
     <p style="margin:0 0 24px;color:#4b5563;">We received a request to reset the password for your Mata3em account. Click the button below to choose a new password.</p>

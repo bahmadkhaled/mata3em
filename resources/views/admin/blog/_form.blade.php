@@ -1,4 +1,4 @@
-﻿<form method="POST" action="{{ $action }}" enctype="multipart/form-data" class="max-w-2xl space-y-4 rounded-xl border bg-white p-6">
+<form method="POST" action="{{ $action }}" enctype="multipart/form-data" class="max-w-2xl space-y-4 rounded-xl border bg-white p-6">
     @csrf
     @if ($method !== 'POST') @method($method) @endif
     <div>

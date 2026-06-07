@@ -1,4 +1,4 @@
-﻿@php
+@php
     $day = strtolower(now()->format('l'));
     $hours = $branch->opening_hours[$day] ?? null;
     $isOpen = false;

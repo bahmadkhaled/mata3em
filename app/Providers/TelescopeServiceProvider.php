@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 
 namespace App\Providers;
 
@@ -7,9 +7,6 @@ use Laravel\Telescope\IncomingEntry;
 use Laravel\Telescope\Telescope;
 use Laravel\Telescope\TelescopeApplicationServiceProvider;
 
-/**
- * Register in bootstrap/providers.php after running: php artisan telescope:install
- */
 class TelescopeServiceProvider extends TelescopeApplicationServiceProvider
 {
     public function register(): void
@@ -47,7 +44,7 @@ class TelescopeServiceProvider extends TelescopeApplicationServiceProvider
     {
         Gate::define('viewTelescope', function ($user = null) {
             return in_array(optional($user)->email, [
-                config('Mata3em.admin_email'),
+                config('mata3em.admin_email'),
             ]);
         });
     }

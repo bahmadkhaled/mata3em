@@ -1,4 +1,4 @@
-﻿@component('emails.layout', ['subject' => 'Verify your Mata3em email'])
+@component('emails.layout', ['subject' => 'Verify your Mata3em email'])
     <h1 style="margin:0 0 16px;font-size:22px;color:#111827;">Verify your email</h1>
     <p style="margin:0 0 16px;color:#4b5563;">Hi {{ $user->name }},</p>
     <p style="margin:0 0 24px;color:#4b5563;">Please confirm your email address to access your Mata3em dashboard.</p>

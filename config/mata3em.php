@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 
 return [
     'tenant_domain_suffix' => env('TENANT_DOMAIN_SUFFIX', 'localhost'),
